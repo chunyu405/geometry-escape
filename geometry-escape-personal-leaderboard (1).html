@@ -244,7 +244,7 @@ function hint(n){document.getElementById('h'+n).classList.toggle('show')}
 function say(id,msg,good){let e=document.getElementById(id);e.textContent=msg;e.className='feedback show '+(good?'good':'bad');if(!good)wrongAttempts++;if(musicOn)sfx(good?'good':'bad')}
 function advance(n){
  if(n<1||n>6||done[n-1])return;
- done[n-1]=true;scoreTotal+=10;stageCompletedAt[n-1]=Date.now();update();sendScore(false);
+ done[n-1]=true;scoreTotal+=[15,15,15,15,20,20][n-1];stageCompletedAt[n-1]=Date.now();update();sendScore(false);
  if(n<=4){
    pendingStage=n;
    document.getElementById('revealTitle').textContent='第 '+n+' 關通關密碼';
