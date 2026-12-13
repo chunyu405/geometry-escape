@@ -237,7 +237,7 @@ function downloadProgress(){
  const csv='\uFEFF'+rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n');
  const a=document.createElement('a'),url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8;'}));a.href=url;a.download='幾何推理大挑戰_闖關紀錄.csv';a.click();URL.revokeObjectURL(url);
 }
-document.addEventListener('pointerdown',startClock,{once:true});
+
 document.getElementById('studentId')?.addEventListener('change',()=>{if(studentCode())setSyncStatus('已輸入座號：'+studentCode());});
 function update(){let n=done.filter(Boolean).length;bar.style.width=(n/6*100)+'%';progress.textContent=`任務進度 ${n} / 6`;updateScore();}
 function hint(n){document.getElementById('h'+n).classList.toggle('show')}
