@@ -205,7 +205,7 @@ document.addEventListener('click',e=>{if(e.target.closest('button') && musicOn &
 document.addEventListener('pointerdown',()=>{if(musicOn)ensureAudio();},{passive:true});
 
 // Google Apps Script Web App URL：部署後請將下方字串換成 /exec 網址
-const SCORE_API_URL = '請在此貼上Google Apps Script部署後的Web App網址';
+const SCORE_API_URL = 'https://script.google.com/macros/s/AKfycbxB8UGgrv3juPAfQzlpXU352nXa7BF1iZPSnujI8DW49dG76AFJp3DUgwlV1nZFF3rU/exec';
 let lastSentSignature='';
 function studentCode(){return (document.getElementById('studentId')?.value||'').trim();}
 function setSyncStatus(msg){const el=document.getElementById('syncStatus');if(el)el.textContent=msg;}
